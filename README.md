@@ -55,23 +55,8 @@
 <h2 align="center">⚙️ Technologies & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,unity,python,dotnet,blender,git,github&theme=dark" />
+  <img src="./assets/technologies.png" width="100%" />
 </p>
-
-<br/>
-
-<!-- GAME DEVELOPMENT -->
-<h2 align="center">🎮 Game Development</h2>
-
-<p align="center">
-  Interested in my games and experiments?
-  <br/>
-  Explore my game development portfolio on itch.io.
-  <br/><br/>
-  <a href="https://amr-yassin.itch.io/"><b>🎮 EXPLORE MY GAMES →</b></a>
-</p>
-
-<br/>
 
 <!-- PROJECTS -->
 <h2 align="center">🚀 Featured Projects</h2>
