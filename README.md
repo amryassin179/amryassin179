@@ -58,6 +58,19 @@
   <img src="./technologies.png" width="100%" />
 </p>
 
+<!-- GAME DEVELOPMENT -->
+<h2 align="center">🎮 Game Development</h2>
+
+<p align="center">
+  Interested in my games and experiments?
+  <br/>
+  Explore my game development portfolio on itch.io.
+  <br/><br/>
+  <a href="https://amr-yassin.itch.io/"><b>🎮 EXPLORE MY GAMES →</b></a>
+</p>
+
+<br/>
+
 <!-- PROJECTS -->
 <h2 align="center">🚀 Featured Projects</h2>
 
