@@ -1,21 +1,3 @@
-## Hi there 👋
-
-<!--
-**amryassin179/amryassin179** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on unity
-- 🌱 I’m currently learning etv
-- 👯 I’m looking to collaborate on etv
-- 🤔 I’m looking for help with hii
-- 💬 Ask me about bro
-- 📫 How to reach me: hh
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
 <h3 align="center">A passionate frontend developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amryassin179&label=Profile%20views&color=0e75b6&style=flat" alt="amryassin179" /> </p>
@@ -34,7 +16,6 @@ Here are some ideas to get you started:
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/https://amr-yassin.itch.io/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://amr-yassin.itch.io/" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/amr-yassin-522813377/?lipi=urn%3ali%3apage%3ad_flagship3_feed%3bwnr525k%2friqj%2bbmsn87xla%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/amr-yassin-522813377/?lipi=urn%3ali%3apage%3ad_flagship3_feed%3bwnr525k%2friqj%2bbmsn87xla%3d%3d" height="30" width="40" /></a>
 <a href="https://instagram.com/https://www.instagram.com/amr_gamess/?hl=ar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/amr_gamess/?hl=ar" height="30" width="40" /></a>
 <a href="https://www.youtube.com/c/https://www.youtube.com/@amryassin-v5k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@amryassin-v5k" height="30" width="40" /></a>
