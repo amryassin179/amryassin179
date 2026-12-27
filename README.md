@@ -1,9 +1,7 @@
-<!-- HEADER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:312E81&height=190&section=header&text=AMR%20YASSIN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Unity%20Game%20Developer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
-<!-- INTRODUCTION -->
 <h2 align="center">Hey there! 👋 I'm Amr</h2>
 
 <p align="center">
@@ -16,7 +14,6 @@
 
 <br/>
 
-<!-- TECHNOLOGIES -->
 <h2 align="center">⚙️ Technologies & Tools</h2>
 
 <p align="center">
@@ -25,55 +22,62 @@
 
 <br/>
 
-<!-- PROJECTS -->
 <h2 align="center">🚀 Featured Projects</h2>
 
-<h3 align="center">🐍 Python Development</h3>
+<h3>🐍 Python Development</h3>
 
-<p align="center">
-  <a href="https://github.com/amryassin179/Python-Games">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amryassin179&repo=Python-Games&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+<table width="100%">
+<tr>
+<td>
 
-<p align="center">
-  A collection of games developed using Python.
-</p>
+<a href="https://github.com/amryassin179/Python-Games"><b>Python Games</b></a>
 
-<br/>
+A collection of games developed using Python.
 
-<h3 align="center">🌐 Web Development</h3>
+<b>Technology:</b> Python
 
-<p align="center">
-  <a href="https://github.com/amryassin179/Fittness_website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amryassin179&repo=Fittness_website&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  A fitness website built using HTML and CSS as a college project.
-</p>
+</td>
+<td align="right">
+<a href="https://github.com/amryassin179/Python-Games">View Repository →</a>
+</td>
+</tr>
+</table>
 
 <br/>
 
-<!-- GAME PORTFOLIO -->
+<h3>🌐 Web Development</h3>
+
+<table width="100%">
+<tr>
+<td>
+
+<a href="https://github.com/amryassin179/Fittness_website"><b>Fitness Website</b></a>
+
+A fitness website built using HTML and CSS as a college project.
+
+<b>Technologies:</b> HTML · CSS
+
+</td>
+<td align="right">
+<a href="https://github.com/amryassin179/Fittness_website">View Repository →</a>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <h2 align="center">🎮 Game Development</h2>
 
 <p align="center">
   Interested in my games and experiments?
   <br/>
-  Check out my game development portfolio on itch.io.
-</p>
-
-<p align="center">
-  <a href="https://amr-yassin.itch.io/">
-    <img src="https://img.shields.io/badge/Explore_My_Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" />
-  </a>
+  Explore my game development portfolio on itch.io.
+  <br/><br/>
+  <a href="https://amr-yassin.itch.io/"><b>🎮 EXPLORE MY GAMES →</b></a>
 </p>
 
 <br/>
 
-<!-- SOCIALS -->
 <h2 align="center">🌐 Find Me Around the Web</h2>
 
 <p align="center">
@@ -96,7 +100,6 @@
 
 <br/>
 
-<!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0D1117&height=100&section=footer" width="100%" />
 </p>
