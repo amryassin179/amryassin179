@@ -7,7 +7,7 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  Hey 👋❤️ I'm <b>Amr Yassin</b>, a Computer Science student and aspiring Game Developer.
+  Hey 👋❤️ I'm <b>Amr Yassin</b>, a second-year Computer Science student and aspiring Game Developer with <b>2 years of experience in game development</b>.
   I'm passionate about creating games, building interactive systems, and exploring different areas of software development.
   <br/><br/>
   My main focus is game development using <b>Unity 6.3 and C#</b>, where I enjoy turning ideas into playable experiences.
