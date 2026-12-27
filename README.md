@@ -55,7 +55,7 @@
 <h2 align="center">⚙️ Technologies & Tools</h2>
 
 <p align="center">
-  <img src="./assets/technologies.png" width="100%" />
+  <img src="./technologies.png" width="100%" />
 </p>
 
 <!-- PROJECTS -->
